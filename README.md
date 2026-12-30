@@ -18,7 +18,7 @@
 
 I'm **Sakibul Hasan Nirob**, also known as **Heisenberg** — from Noakhali, Bangladesh.
 
-I'm the **original idea creator and co-founder of [Rhythmos](https://github.com/taikoris/Rhythmos)**, a free, open-source Android music & video player with background playback, offline downloads, lyrics, and Shazam-style song identification. No ads. No paywall. Music for everyone.
+I'm the **original idea creator and co-founder of [Rhythmos](https://github.com/sakibulhasannirob/Rhythmos)**, a free, open-source Android music & video player with background playback, offline downloads, lyrics, and Shazam-style song identification. No ads. No paywall. Music for everyone.
 
 I love building things people actually use — apps, short videos, games, and experiments with AI.
 
@@ -32,7 +32,10 @@ I love building things people actually use — apps, short videos, games, and ex
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=sakibulhasannirob&repo=Rhythmos&theme=transparent&title_color=ffc17a&icon_color=ffc17a&text_color=e5e5e5&border_color=b45309" alt="Rhythmos" />
 </a>
 
-**Rhythmos** — YouTube Music discovery · background play · offline downloads · synced lyrics · song identification · playlist transfer from Spotify & YouTube Music
+**Rhythmos** — free Android music player, no ads, no paywall 🎵
+Smart search · autoplay · Daily Mix home · offline downloads · synced lyrics · song identification · share cards
+
+<a href="https://github.com/sakibulhasannirob/Rhythmos/releases/latest/download/Rhythmos.apk"><img src="https://img.shields.io/badge/⬇_Download_Rhythmos-Free_APK-ffc17a?style=for-the-badge&labelColor=252831" alt="Download Rhythmos" /></a>
 
 </div>
 
